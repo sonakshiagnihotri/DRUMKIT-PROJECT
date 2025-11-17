@@ -1,0 +1,62 @@
+body{
+    text-align: center;
+    background-color: rgb(142, 234, 255);
+}
+
+h1{
+    font-size: 5rem;
+    color: #F7E7CE;
+    font-family: "Arvo", cursive;
+    text-shadow: 3px 0 rgb(0, 0, 0);
+
+}
+footer{
+    color: #F7E7CE;
+    font-family: sans-serif;
+}
+
+.set{
+    margin: 10% auto;
+}
+
+.w{
+    background-image: url("./images/crash.png");
+}
+.a{
+    background-image: url("./images/kick.png");
+}
+.s{
+    background-image: url("./images/snare.png");
+}
+.d{
+    background-image: url("./images/tom1.png");
+}
+.j{
+    background-image: url("./images/tom2.png");
+}
+.k{
+    background-image: url("./images/tom3.png");
+}
+.l{
+    background-image: url("./images/tom4.png");
+}
+.pressed{
+    box-shadow: 0 3px 4px 0 #F7E7CE;
+    opacity: 0.5 ;
+}
+.drum{
+    outline: none;
+    border: 10px solid;
+    font-size: 3rem;
+    font-family: "Arvo", cursive;
+    line-height: 2;
+    font-weight: 900;
+    color: rgb(63, 43, 161);
+    text-shadow: 3px 0 #F7E7CE;
+    height: 150px;
+    width: 150px;
+    border-radius: 15px;
+    text-align:center;
+    margin: 10px;
+    background-color: white;
+}
